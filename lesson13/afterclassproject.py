@@ -1,9 +1,12 @@
-empty_list=[]
+def tuple_product(numbers):
+    product = 1
+    for num in numbers:
+        product *= num
+    return product
 
 
-print()
+tup1 = (4, 3, 2, 2, -1, 18)
+tup2 = (2, 4, 8, 8, 3, 2, 9)
 
-numbers=[1,2,3,4,5]
-
-print(numbers)
-
+print("Product of tup1:", tuple_product(tup1))
+print("Product of tup2:", tuple_product(tup2))
